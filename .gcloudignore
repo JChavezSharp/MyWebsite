@@ -1,0 +1,7 @@
+.gcloudignore
+.git/
+bin/
+obj/
+output/
+temp/
+cache/
