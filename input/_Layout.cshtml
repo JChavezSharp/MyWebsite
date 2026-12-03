@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@Document.GetString("Title") - My Blog</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/">Home</a>
+            @* <a href="/feed.rss">RSS</a> *@
+        </nav>
+    </header>
+
+    <main>
+        <h1>@Document.GetString("Title")</h1>
+        @if (Document.ContainsKey("Published"))
+        {
+            <p class="meta">Published on @Document.GetDateTime("Published").ToString("MMMM dd, yyyy")</p>
+        }
+        @RenderBody()
+    </main>
+</body>
+</html>

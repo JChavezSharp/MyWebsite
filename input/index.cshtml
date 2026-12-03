@@ -1,0 +1,15 @@
+﻿Title: Recent Posts
+---
+@foreach (IDocument post in OutputPages
+    .Where(x => x.Source.Parent.Name.Equals("posts"))
+    .OrderByDescending(x => x.GetDateTime("Published")))
+{
+    <article class="post-card">
+        <h2><a href="@Context.GetLink(post)">@post.GetString("Title")</a></h2>
+        <p class="meta">@post.GetDateTime("Published").ToString("MMMM dd, yyyy")</p>
+        @if (post.ContainsKey("Lead"))
+        {
+            <p>@post.GetString("Lead")</p>
+        }
+    </article>
+}

@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|c:\\users\\newsu\\source\\repos\\statiq\\mywebsite\\input\\posts\\second-post.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|solutionrelative:input\\posts\\second-post.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|c:\\users\\newsu\\source\\repos\\statiq\\mywebsite\\input\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|solutionrelative:input\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|c:\\users\\newsu\\source\\repos\\statiq\\mywebsite\\input\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|solutionrelative:input\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|c:\\users\\newsu\\source\\repos\\statiq\\mywebsite\\input\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|solutionrelative:input\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|c:\\users\\newsu\\source\\repos\\statiq\\mywebsite\\input\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|solutionrelative:input\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|c:\\users\\newsu\\source\\repos\\statiq\\mywebsite\\input\\index.cshtml||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|solutionrelative:input\\index.cshtml||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|c:\\users\\newsu\\source\\repos\\statiq\\mywebsite\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB57D3B-707C-4984-F1EA-5BFB2458FEDA}|MyWebsite.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 193,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "second-post.md",
+              "DocumentMoniker": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\posts\\second-post.md",
+              "RelativeDocumentMoniker": "input\\posts\\second-post.md",
+              "ToolTip": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\posts\\second-post.md",
+              "RelativeToolTip": "input\\posts\\second-post.md",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-02T23:16:40.885Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\index.cshtml",
+              "RelativeDocumentMoniker": "input\\index.cshtml",
+              "ToolTip": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\index.cshtml",
+              "RelativeToolTip": "input\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T23:02:03.278Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\style.css",
+              "RelativeDocumentMoniker": "input\\style.css",
+              "ToolTip": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\style.css",
+              "RelativeToolTip": "input\\style.css",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-02T22:59:06.756Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "input\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\_Layout.cshtml",
+              "RelativeToolTip": "input\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T22:58:04.374Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "input\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\_ViewStart.cshtml",
+              "RelativeToolTip": "input\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T22:57:16.95Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\index.cshtml",
+              "RelativeDocumentMoniker": "input\\index.cshtml",
+              "ToolTip": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\input\\index.cshtml",
+              "RelativeToolTip": "input\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T22:49:40.966Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\NewSu\\source\\repos\\statiq\\MyWebsite\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T22:48:15.093Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
